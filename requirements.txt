@@ -1,0 +1,29 @@
+fastapi
+uvicorn[standard]
+gunicorn
+
+# 配置管理
+pydantic
+pydantic-settings
+python-dotenv
+
+# 数据库
+sqlalchemy[asyncio]
+aiomysql
+
+# Redis
+redis[hiredis]
+
+# JWT & 密码
+python-jose[cryptography]
+bcrypt
+
+# 日志
+loguru
+
+# 静态文件 & 图片处理（可选）
+Pillow
+python-multipart
+
+# HTTP 客户端（可选）
+aiohttp
